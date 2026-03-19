@@ -1,0 +1,289 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aher Krishi Udyog | Modern Farming Solutions</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root{
+--primary-color:#0b6623;
+--secondary-color:#2e7d32;
+--accent-color:#4caf50;
+--light-color:#f4f4f4;
+--dark-color:#333;
+--text-light:#c7f7c7;
+}
+
+body{
+line-height:1.6;
+color:var(--dark-color);
+}
+
+.container{
+width:100%;
+max-width:1200px;
+margin:auto;
+padding:0 20px;
+}
+
+/* Header */
+
+header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:var(--primary-color);
+padding:15px 40px;
+color:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo-section{
+display:flex;
+align-items:center;
+}
+
+.logo{
+width:70px;
+height:70px;
+margin-right:15px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.logo-text h1{
+font-size:28px;
+font-weight:700;
+}
+
+.logo-text p{
+font-size:14px;
+color:var(--text-light);
+}
+
+/* Navigation */
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:600;
+font-size:16px;
+transition:0.3s;
+position:relative;
+}
+
+nav ul li a:hover{
+color:var(--text-light);
+}
+
+nav ul li a::after{
+content:'';
+position:absolute;
+bottom:-5px;
+left:0;
+width:0;
+height:2px;
+background:var(--accent-color);
+transition:width 0.3s;
+}
+
+nav ul li a:hover::after{
+width:100%;
+}
+
+.menu-toggle{
+display:none;
+cursor:pointer;
+}
+
+.menu-toggle i{
+font-size:24px;
+}
+
+/* Hero */
+
+.hero{
+height:600px;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1500382017468-9049fed747ef") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-text{
+max-width:800px;
+padding:40px;
+animation:fadeIn 1.5s;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.hero-text h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+background:var(--accent-color);
+color:white;
+padding:12px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+border:2px solid var(--accent-color);
+transition:0.3s;
+}
+
+.btn:hover{
+background:transparent;
+color:var(--accent-color);
+}
+
+/* Footer */
+
+footer{
+background:var(--dark-color);
+color:white;
+padding:50px 0 20px;
+}
+
+.footer-bottom{
+text-align:center;
+padding-top:20px;
+border-top:1px solid rgba(255,255,255,0.1);
+font-size:14px;
+color:#bbb;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.menu-toggle{
+display:block;
+}
+
+nav{
+position:absolute;
+top:100%;
+left:0;
+width:100%;
+background:var(--primary-color);
+padding:20px;
+display:none;
+}
+
+nav.active{
+display:block;
+}
+
+nav ul{
+flex-direction:column;
+}
+
+nav ul li{
+margin:10px 0;
+}
+
+.hero-text h2{
+font-size:36px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-section">
+<img src="logo aher.png" class="logo">
+<div class="logo-text">
+<h1>Aher Krishi Udyog</h1>
+<p>Aher Group | Sangamner</p>
+</div>
+</div>
+
+<div class="menu-toggle">
+<i class="fas fa-bars"></i>
+</div>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+<h2>Modern Farming Solutions</h2>
+<p>Providing modern agriculture equipment and services for better farming.</p>
+<a href="#" class="btn">Visit Now</a>
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-bottom">
+<p>© 2023 Aher Krishi Udyog | All Rights Reserved | Designed by Aher Group</p>
+</div>
+
+</footer>
+
+<script>
+
+document.querySelector('.menu-toggle').addEventListener('click',function(){
+document.querySelector('nav').classList.toggle('active');
+});
+N
+</script>
+
+</body>
+</html>
+```
